@@ -1,0 +1,1037 @@
+{
+  "artifacts": [
+    {
+      "path": "third-party-licenses/tesseract-dependencies/gcc-14.1.0-COPYING.RUNTIME",
+      "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+      "size": 3324,
+      "url": "https://gcc.gnu.org/git/?p=gcc.git;a=blob_plain;f=COPYING.RUNTIME;hb=releases/gcc-14.1.0"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/gnu-GPL-2.0.txt",
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+      "size": 17984,
+      "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/gnu-GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "size": 35149,
+      "url": "https://www.gnu.org/licenses/gpl-3.0.txt"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/gnu-LGPL-2.1.txt",
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+      "size": 26419,
+      "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/jbigkit-2.1-license-COPYING",
+      "sha256": "91df39d1816bfb17a4dda2d3d2c83b1f6f2d38d53e53e41e8f97ad5ac46a0cad",
+      "size": 17982,
+      "url": "https://www.cl.cam.ac.uk/~mgk25/download/jbigkit-2.1.tar.gz"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/leptonica-1.84.1-license-leptonica-license.txt",
+      "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806",
+      "size": 1521,
+      "url": "https://github.com/DanBloomberg/leptonica/archive/refs/tags/1.84.1.tar.gz"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/libiconv-1.17-authors-AUTHORS",
+      "sha256": "ed10ef2a01effb12849006d43262ffde5cf72a7d5423bbc8aa66fc6959774c0c",
+      "size": 31,
+      "url": "https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.17.tar.gz"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/libiconv-1.17-license-COPYING",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "size": 35147,
+      "url": "https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.17.tar.gz"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/tesseract-5.4.0-authors-AUTHORS",
+      "sha256": "720862b7253993b348fe15f37ed6e0d4feb0fc8df8324284d75975d54dd29923",
+      "size": 787,
+      "url": "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.4.0.tar.gz"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/tesseract-5.4.0-license-LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358,
+      "url": "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.4.0.tar.gz"
+    },
+    {
+      "path": "third-party-sources/jbigkit-2.1.tar.gz",
+      "sha256": "de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932",
+      "size": 438710,
+      "url": "https://www.cl.cam.ac.uk/~mgk25/download/jbigkit-2.1.tar.gz"
+    },
+    {
+      "path": "third-party-sources/leptonica-1.84.1.tar.gz",
+      "sha256": "ecd7a868403b3963c4e33623595d77f2c87667e2cfdd9b370f87729192061bef",
+      "size": 13160084,
+      "url": "https://github.com/DanBloomberg/leptonica/archive/refs/tags/1.84.1.tar.gz"
+    },
+    {
+      "path": "third-party-sources/libiconv-1.17.tar.gz",
+      "sha256": "8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313",
+      "size": 5413283,
+      "url": "https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.17.tar.gz"
+    },
+    {
+      "path": "third-party-sources/tesseract-5.4.0.tar.gz",
+      "sha256": "30ceffd9b86780f01cbf4eaf9b7fc59abddfcbaf5bbd52f9a633c6528cb183fd",
+      "size": 1900009,
+      "url": "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.4.0.tar.gz"
+    }
+  ],
+  "direct_license_records": [
+    {
+      "component_name": "GNU GPL version 2.0",
+      "file": {
+        "path": "third-party-licenses/tesseract-dependencies/gnu-GPL-2.0.txt",
+        "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+        "size": 17984,
+        "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt"
+      },
+      "id": "gnu-gpl-2.0",
+      "known_license": "GPL-2.0-only",
+      "runtime_files": [
+        "libjbig-0.dll"
+      ],
+      "status": "collected",
+      "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt"
+    },
+    {
+      "component_name": "GNU GPL version 3.0",
+      "file": {
+        "path": "third-party-licenses/tesseract-dependencies/gnu-GPL-3.0.txt",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "size": 35149,
+        "url": "https://www.gnu.org/licenses/gpl-3.0.txt"
+      },
+      "id": "gnu-gpl-3.0",
+      "known_license": "GPL-3.0-only",
+      "runtime_files": [
+        "libgcc_s_seh-1.dll",
+        "libstdc++-6.dll"
+      ],
+      "status": "collected",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.txt"
+    },
+    {
+      "component_name": "GNU LGPL version 2.1",
+      "file": {
+        "path": "third-party-licenses/tesseract-dependencies/gnu-LGPL-2.1.txt",
+        "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+        "size": 26419,
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      },
+      "id": "gnu-lgpl-2.1",
+      "known_license": "LGPL-2.1-only",
+      "runtime_files": [
+        "libiconv-2.dll"
+      ],
+      "status": "collected",
+      "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+    },
+    {
+      "component_name": "GCC 14.1.0 runtime library exception",
+      "file": {
+        "path": "third-party-licenses/tesseract-dependencies/gcc-14.1.0-COPYING.RUNTIME",
+        "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+        "size": 3324,
+        "url": "https://gcc.gnu.org/git/?p=gcc.git;a=blob_plain;f=COPYING.RUNTIME;hb=releases/gcc-14.1.0"
+      },
+      "id": "gcc-14.1.0-runtime-exception",
+      "known_license": "GCC Runtime Library Exception",
+      "runtime_files": [
+        "libgcc_s_seh-1.dll",
+        "libstdc++-6.dll"
+      ],
+      "status": "collected",
+      "url": "https://gcc.gnu.org/git/?p=gcc.git;a=blob_plain;f=COPYING.RUNTIME;hb=releases/gcc-14.1.0"
+    }
+  ],
+  "gaps": [],
+  "known_copyleft_sources": [
+    {
+      "component_name": "Tesseract OCR",
+      "evidence": [
+        {
+          "archive_member": "tesseract-5.4.0/AUTHORS",
+          "path": "third-party-licenses/tesseract-dependencies/tesseract-5.4.0-authors-AUTHORS",
+          "role": "authors",
+          "sha256": "720862b7253993b348fe15f37ed6e0d4feb0fc8df8324284d75975d54dd29923",
+          "size": 787
+        },
+        {
+          "archive_member": "tesseract-5.4.0/LICENSE",
+          "path": "third-party-licenses/tesseract-dependencies/tesseract-5.4.0-license-LICENSE",
+          "role": "license",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "size": 11358
+        }
+      ],
+      "id": "tesseract",
+      "known_license": "Apache-2.0",
+      "runtime_files": [
+        "tesseract.exe",
+        "libtesseract-5.dll"
+      ],
+      "status": "collected"
+    },
+    {
+      "component_name": "Leptonica",
+      "evidence": [
+        {
+          "archive_member": "leptonica-1.84.1/leptonica-license.txt",
+          "path": "third-party-licenses/tesseract-dependencies/leptonica-1.84.1-license-leptonica-license.txt",
+          "role": "license",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806",
+          "size": 1521
+        }
+      ],
+      "id": "leptonica",
+      "known_license": "BSD-2-Clause",
+      "runtime_files": [
+        "libleptonica-6.dll"
+      ],
+      "status": "collected"
+    },
+    {
+      "component_name": "JBIG-KIT",
+      "evidence": [
+        {
+          "archive_member": "jbigkit-2.1/COPYING",
+          "path": "third-party-licenses/tesseract-dependencies/jbigkit-2.1-license-COPYING",
+          "role": "license",
+          "sha256": "91df39d1816bfb17a4dda2d3d2c83b1f6f2d38d53e53e41e8f97ad5ac46a0cad",
+          "size": 17982
+        }
+      ],
+      "id": "jbigkit",
+      "known_license": "GPL-2.0-or-later",
+      "runtime_files": [
+        "libjbig-0.dll"
+      ],
+      "status": "collected"
+    },
+    {
+      "component_name": "GNU libiconv",
+      "evidence": [
+        {
+          "archive_member": "libiconv-1.17/AUTHORS",
+          "path": "third-party-licenses/tesseract-dependencies/libiconv-1.17-authors-AUTHORS",
+          "role": "authors",
+          "sha256": "ed10ef2a01effb12849006d43262ffde5cf72a7d5423bbc8aa66fc6959774c0c",
+          "size": 31
+        },
+        {
+          "archive_member": "libiconv-1.17/COPYING",
+          "path": "third-party-licenses/tesseract-dependencies/libiconv-1.17-license-COPYING",
+          "role": "license",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "size": 35147
+        }
+      ],
+      "id": "libiconv",
+      "known_license": "LGPL-2.1-or-later",
+      "runtime_files": [
+        "libiconv-2.dll"
+      ],
+      "status": "collected"
+    },
+    {
+      "component_name": "GNU GPL version 2.0",
+      "evidence": {
+        "path": "third-party-licenses/tesseract-dependencies/gnu-GPL-2.0.txt",
+        "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+        "size": 17984,
+        "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt"
+      },
+      "id": "gnu-gpl-2.0",
+      "known_license": "GPL-2.0-only",
+      "runtime_files": [
+        "libjbig-0.dll"
+      ],
+      "status": "collected"
+    },
+    {
+      "component_name": "GNU GPL version 3.0",
+      "evidence": {
+        "path": "third-party-licenses/tesseract-dependencies/gnu-GPL-3.0.txt",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "size": 35149,
+        "url": "https://www.gnu.org/licenses/gpl-3.0.txt"
+      },
+      "id": "gnu-gpl-3.0",
+      "known_license": "GPL-3.0-only",
+      "runtime_files": [
+        "libgcc_s_seh-1.dll",
+        "libstdc++-6.dll"
+      ],
+      "status": "collected"
+    },
+    {
+      "component_name": "GNU LGPL version 2.1",
+      "evidence": {
+        "path": "third-party-licenses/tesseract-dependencies/gnu-LGPL-2.1.txt",
+        "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+        "size": 26419,
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      },
+      "id": "gnu-lgpl-2.1",
+      "known_license": "LGPL-2.1-only",
+      "runtime_files": [
+        "libiconv-2.dll"
+      ],
+      "status": "collected"
+    },
+    {
+      "component_name": "GCC 14.1.0 runtime library exception",
+      "evidence": {
+        "path": "third-party-licenses/tesseract-dependencies/gcc-14.1.0-COPYING.RUNTIME",
+        "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+        "size": 3324,
+        "url": "https://gcc.gnu.org/git/?p=gcc.git;a=blob_plain;f=COPYING.RUNTIME;hb=releases/gcc-14.1.0"
+      },
+      "id": "gcc-14.1.0-runtime-exception",
+      "known_license": "GCC Runtime Library Exception",
+      "runtime_files": [
+        "libgcc_s_seh-1.dll",
+        "libstdc++-6.dll"
+      ],
+      "status": "collected"
+    }
+  ],
+  "payload_root": ".",
+  "purpose": "OCR third-party source/license evidence and PE dependency graph",
+  "runtime": {
+    "parse_errors": {},
+    "reachable_pe_files": [
+      {
+        "exported_versions": {},
+        "imports": [
+          "ADVAPI32.dll",
+          "bcrypt.dll",
+          "KERNEL32.dll",
+          "libb2-1.dll",
+          "libbz2-1.dll",
+          "libcrypto-3-x64.dll",
+          "libexpat-1.dll",
+          "libiconv-2.dll",
+          "liblz4.dll",
+          "liblzma-5.dll",
+          "libzstd.dll",
+          "msvcrt.dll",
+          "zlib1.dll"
+        ],
+        "path": "runtime/tesseract/libarchive-13.dll",
+        "sha256": "98b9b7e9259f23eab6749ee25cca2c0643f09df6b23c58229fd43bf6249195e9",
+        "size": 769154,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libb2-1.dll",
+        "sha256": "7fb8418a1172042dab5227fcd466b1bf293737f5b5cf35359e851516227f109c",
+        "size": 34372,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libbz2-1.dll",
+        "sha256": "b79cd3a7102e359ef6324e98966a67939e58ec2b651ae2847cae84a4dfa453f7",
+        "size": 100964,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "ADVAPI32.dll",
+          "CRYPT32.dll",
+          "KERNEL32.dll",
+          "msvcrt.dll",
+          "USER32.dll",
+          "WS2_32.dll"
+        ],
+        "path": "runtime/tesseract/libcrypto-3-x64.dll",
+        "sha256": "c0674a225d30f1642ca1da45ac040a9c1885d8f23883532b42987bae458edc4d",
+        "size": 5130880,
+        "version_info": {
+          "CompanyName": "The OpenSSL Project, https://www.openssl.org/",
+          "FileVersion": "3.3.1",
+          "LegalCopyright": "Copyright 1998-2024 The OpenSSL Authors. All rights reserved.",
+          "ProductName": "The OpenSSL Toolkit",
+          "ProductVersion": "3.3.1"
+        }
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libdeflate.dll",
+        "sha256": "b6ee7b31a23605d8e8b9be5eae782a3ddf7adf2b7ca2c8e0041bdfd4fe4659ee",
+        "size": 91035,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libexpat-1.dll",
+        "sha256": "d9ea333175b1e995bbe6a062567f38ff362f1b2f369fa8ebdb0eeed21813bdc6",
+        "size": 188909,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libwinpthread-1.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libgcc_s_seh-1.dll",
+        "sha256": "b22b954397a52703579d92db64b57812af70f2afcafe2e742a009c1640b9ec1a",
+        "size": 150707,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libgif-7.dll",
+        "sha256": "a1a179853ae6fad8eb045b8e9f12c55e6fc99929446b02fa345512354cf5e582",
+        "size": 41367,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {
+          "_libiconv_version": {
+            "major": 1,
+            "minor": 17,
+            "raw_uint32_hex": "0x00000111",
+            "rva": 139280,
+            "version": "1.17"
+          }
+        },
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libiconv-2.dll",
+        "sha256": "967189adfbc889fde89aafc867f7a1f02731f8592cf6fd5a4ace1929213e2e13",
+        "size": 1118202,
+        "version_info": {
+          "CompanyName": "Free Software Foundation",
+          "FileVersion": "1.17",
+          "LegalCopyright": "Copyright (C) 1999-2022",
+          "ProductName": "libiconv: character set conversion library",
+          "ProductVersion": "1.17"
+        }
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libjbig-0.dll",
+        "sha256": "275a827ba6839d47cfdbe059db1b1b403a92ff26e2b76a29362915487868bef2",
+        "size": 62083,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libgcc_s_seh-1.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libjpeg-8.dll",
+        "sha256": "e44514c4e7753635e79bdb668f1e10315c1a93287f8d044ae74594ed57de619d",
+        "size": 912746,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "GDI32.dll",
+          "KERNEL32.dll",
+          "libgif-7.dll",
+          "libjpeg-8.dll",
+          "libopenjp2-7.dll",
+          "libpng16-16.dll",
+          "libtiff-6.dll",
+          "libwebp-7.dll",
+          "libwebpmux-3.dll",
+          "msvcrt.dll",
+          "USER32.dll",
+          "zlib1.dll"
+        ],
+        "path": "runtime/tesseract/libleptonica-6.dll",
+        "sha256": "26861baff4d25446a03ed1f6064d2eae7435eddf51bb36af4e634c0eb4eb3af0",
+        "size": 2721006,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libgcc_s_seh-1.dll",
+          "libstdc++-6.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libLerc.dll",
+        "sha256": "4ab688c7c5c4afdfee0f519f942759137067a7876a1c1bb825ee575b0a5760b1",
+        "size": 761261,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/liblz4.dll",
+        "sha256": "1b64d6429ae4aacf9eb35b8158d98556859a5c5e8ee817e155da343e194dd8e3",
+        "size": 147105,
+        "version_info": {
+          "CompanyName": "Yann Collet",
+          "FileVersion": "1.9.4.0",
+          "LegalCopyright": "Copyright (C) 2013-2020, Yann Collet",
+          "ProductName": "LZ4",
+          "ProductVersion": "1.9.4.0"
+        }
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/liblzma-5.dll",
+        "sha256": "3a599d97ea4dd002166ee7ffdc527c129d2cf8b05e9152ca7cae006c4187977e",
+        "size": 184667,
+        "version_info": {
+          "CompanyName": "The Tukaani Project <https://tukaani.org/>",
+          "FileVersion": "5.6.2",
+          "ProductName": "XZ Utils <https://tukaani.org/xz/>",
+          "ProductVersion": "5.6.2"
+        }
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libgcc_s_seh-1.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libopenjp2-7.dll",
+        "sha256": "5ff762ff6d672a06ee502819daf1494aa3aa3acf408805f0429303e026705011",
+        "size": 462194,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll",
+          "zlib1.dll"
+        ],
+        "path": "runtime/tesseract/libpng16-16.dll",
+        "sha256": "f1b0a9d6cf3b8809c22fa0e27b5b82d9357e5bca43ab0ce8762f55fb303ed23f",
+        "size": 247380,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libsharpyuv-0.dll",
+        "sha256": "60bcc87ac64a834e967e9ec9461be37395dbc090c579f3e23497ef69a5d8323e",
+        "size": 57852,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libgcc_s_seh-1.dll",
+          "libwinpthread-1.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libstdc++-6.dll",
+        "sha256": "0d9c01ab1771df439c75f144b2d855b4ac400243f006d14d9a043493de628f0d",
+        "size": 2409896,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libarchive-13.dll",
+          "libgcc_s_seh-1.dll",
+          "libleptonica-6.dll",
+          "libstdc++-6.dll",
+          "libwinpthread-1.dll",
+          "msvcrt.dll",
+          "WS2_32.dll"
+        ],
+        "path": "runtime/tesseract/libtesseract-5.dll",
+        "sha256": "279488c41bd341edaa03dcd097faa33604ba330e6254ac97bcaf2229d8d7ac1a",
+        "size": 101471336,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libdeflate.dll",
+          "libjbig-0.dll",
+          "libjpeg-8.dll",
+          "libLerc.dll",
+          "liblzma-5.dll",
+          "libwebp-7.dll",
+          "libzstd.dll",
+          "msvcrt.dll",
+          "zlib1.dll"
+        ],
+        "path": "runtime/tesseract/libtiff-6.dll",
+        "sha256": "e000306d3de299b05ebef443e48c1486d9fa291b0244f6ca6225843b75fdf581",
+        "size": 576887,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libsharpyuv-0.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libwebp-7.dll",
+        "sha256": "687b8859e1f739dad5800fdc293a6ee1fd0dd4b33380ab283681a5a12eb3d4fa",
+        "size": 743580,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libwebp-7.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libwebpmux-3.dll",
+        "sha256": "ad10bacecd37b44c7c2c813da098a8bf6a42a3bf0152f7f33726d216815558f9",
+        "size": 78730,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libwinpthread-1.dll",
+        "sha256": "bbcbe5eb8e806f3537585d4c9832b4ee15f86617328a566695d7d3728aa370ee",
+        "size": 60798,
+        "version_info": {
+          "CompanyName": "MinGW-W64 Project. All rights reserved.",
+          "FileVersion": "1, 0, 0, 0",
+          "LegalCopyright": "Copyright (C) MinGW-W64 Project Members 2010-2023",
+          "ProductVersion": "1, 0, 0, 0"
+        }
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/libzstd.dll",
+        "sha256": "f216ea8efb5b3bb9ad3d938fb9ac07e3b8f78c2c92faab03d2c468d0b6798a5a",
+        "size": 1179848,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "libarchive-13.dll",
+          "libgcc_s_seh-1.dll",
+          "libleptonica-6.dll",
+          "libstdc++-6.dll",
+          "libtesseract-5.dll",
+          "libtiff-6.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/tesseract.exe",
+        "sha256": "babb405f4366b480d02cd8ff2bac8d497170f6c1711ce6f3d5d8bf0fb7fa6ed9",
+        "size": 1585024,
+        "version_info": {}
+      },
+      {
+        "exported_versions": {},
+        "imports": [
+          "KERNEL32.dll",
+          "msvcrt.dll"
+        ],
+        "path": "runtime/tesseract/zlib1.dll",
+        "sha256": "cb7ab3788d10940df874acd97b1821bbb5ee4a91f3eec11982bb5bf7a3c96443",
+        "size": 120814,
+        "version_info": {}
+      }
+    ],
+    "removed_unreachable_pe_files": [],
+    "required_files_check": {
+      "expected": [
+        "libarchive-13.dll",
+        "libb2-1.dll",
+        "libbz2-1.dll",
+        "libcrypto-3-x64.dll",
+        "libdeflate.dll",
+        "libexpat-1.dll",
+        "libgcc_s_seh-1.dll",
+        "libgif-7.dll",
+        "libiconv-2.dll",
+        "libjbig-0.dll",
+        "libjpeg-8.dll",
+        "libleptonica-6.dll",
+        "liblerc.dll",
+        "liblz4.dll",
+        "liblzma-5.dll",
+        "libopenjp2-7.dll",
+        "libpng16-16.dll",
+        "libsharpyuv-0.dll",
+        "libstdc++-6.dll",
+        "libtesseract-5.dll",
+        "libtiff-6.dll",
+        "libwebp-7.dll",
+        "libwebpmux-3.dll",
+        "libwinpthread-1.dll",
+        "libzstd.dll",
+        "tesseract.exe",
+        "zlib1.dll"
+      ],
+      "expected_not_reached": [],
+      "path": "/home/ubuntu/pdfmd-windows/build/ocr-required-files.json",
+      "reachable": [
+        "libarchive-13.dll",
+        "libb2-1.dll",
+        "libbz2-1.dll",
+        "libcrypto-3-x64.dll",
+        "libdeflate.dll",
+        "libexpat-1.dll",
+        "libgcc_s_seh-1.dll",
+        "libgif-7.dll",
+        "libiconv-2.dll",
+        "libjbig-0.dll",
+        "libjpeg-8.dll",
+        "libleptonica-6.dll",
+        "libLerc.dll",
+        "liblz4.dll",
+        "liblzma-5.dll",
+        "libopenjp2-7.dll",
+        "libpng16-16.dll",
+        "libsharpyuv-0.dll",
+        "libstdc++-6.dll",
+        "libtesseract-5.dll",
+        "libtiff-6.dll",
+        "libwebp-7.dll",
+        "libwebpmux-3.dll",
+        "libwinpthread-1.dll",
+        "libzstd.dll",
+        "tesseract.exe",
+        "zlib1.dll"
+      ],
+      "reached_not_listed": [],
+      "status": "match"
+    },
+    "seed": "runtime/tesseract/tesseract.exe",
+    "unresolved_imports": {
+      "libLerc.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libarchive-13.dll": [
+        "ADVAPI32.dll",
+        "bcrypt.dll",
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libb2-1.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libbz2-1.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libcrypto-3-x64.dll": [
+        "ADVAPI32.dll",
+        "CRYPT32.dll",
+        "KERNEL32.dll",
+        "msvcrt.dll",
+        "USER32.dll",
+        "WS2_32.dll"
+      ],
+      "libdeflate.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libexpat-1.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libgcc_s_seh-1.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libgif-7.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libiconv-2.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libjbig-0.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libjpeg-8.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libleptonica-6.dll": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "msvcrt.dll",
+        "USER32.dll"
+      ],
+      "liblz4.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "liblzma-5.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libopenjp2-7.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libpng16-16.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libsharpyuv-0.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libstdc++-6.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libtesseract-5.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll",
+        "WS2_32.dll"
+      ],
+      "libtiff-6.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libwebp-7.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libwebpmux-3.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libwinpthread-1.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "libzstd.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "tesseract.exe": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "zlib1.dll": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    "windows_system_dlls_are_allowed": true
+  },
+  "schema_version": "1.0",
+  "script": "build/prepare-ocr-licenses.py",
+  "source_records": [
+    {
+      "archive": {
+        "path": "third-party-sources/tesseract-5.4.0.tar.gz",
+        "sha256": "30ceffd9b86780f01cbf4eaf9b7fc59abddfcbaf5bbd52f9a633c6528cb183fd",
+        "size": 1900009,
+        "url": "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.4.0.tar.gz"
+      },
+      "archive_url": "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.4.0.tar.gz",
+      "association_note": "Upstream source/tag association; do not treat as exact DLL build identity unless PE version_info below independently agrees.",
+      "component_name": "Tesseract OCR",
+      "id": "tesseract",
+      "known_license": "Apache-2.0",
+      "licenses": [
+        {
+          "archive_member": "tesseract-5.4.0/AUTHORS",
+          "path": "third-party-licenses/tesseract-dependencies/tesseract-5.4.0-authors-AUTHORS",
+          "role": "authors",
+          "sha256": "720862b7253993b348fe15f37ed6e0d4feb0fc8df8324284d75975d54dd29923",
+          "size": 787
+        },
+        {
+          "archive_member": "tesseract-5.4.0/LICENSE",
+          "path": "third-party-licenses/tesseract-dependencies/tesseract-5.4.0-license-LICENSE",
+          "role": "license",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "size": 11358
+        }
+      ],
+      "runtime_files": [
+        "tesseract.exe",
+        "libtesseract-5.dll"
+      ],
+      "status": "collected",
+      "version_requested": "5.4.0"
+    },
+    {
+      "archive": {
+        "path": "third-party-sources/leptonica-1.84.1.tar.gz",
+        "sha256": "ecd7a868403b3963c4e33623595d77f2c87667e2cfdd9b370f87729192061bef",
+        "size": 13160084,
+        "url": "https://github.com/DanBloomberg/leptonica/archive/refs/tags/1.84.1.tar.gz"
+      },
+      "archive_url": "https://github.com/DanBloomberg/leptonica/archive/refs/tags/1.84.1.tar.gz",
+      "association_note": "Upstream source/tag association; do not treat as exact DLL build identity unless PE version_info below independently agrees.",
+      "component_name": "Leptonica",
+      "id": "leptonica",
+      "known_license": "BSD-2-Clause",
+      "licenses": [
+        {
+          "archive_member": "leptonica-1.84.1/leptonica-license.txt",
+          "path": "third-party-licenses/tesseract-dependencies/leptonica-1.84.1-license-leptonica-license.txt",
+          "role": "license",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806",
+          "size": 1521
+        }
+      ],
+      "optional_members_not_present": [
+        "authors"
+      ],
+      "runtime_files": [
+        "libleptonica-6.dll"
+      ],
+      "status": "collected",
+      "version_requested": "1.84.1"
+    },
+    {
+      "archive": {
+        "path": "third-party-sources/jbigkit-2.1.tar.gz",
+        "sha256": "de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932",
+        "size": 438710,
+        "url": "https://www.cl.cam.ac.uk/~mgk25/download/jbigkit-2.1.tar.gz"
+      },
+      "archive_url": "https://www.cl.cam.ac.uk/~mgk25/download/jbigkit-2.1.tar.gz",
+      "association_note": "Upstream source/tag association; do not treat as exact DLL build identity unless PE version_info below independently agrees.",
+      "binary_evidence": {
+        "needles": {
+          "2.1": {
+            "found": true,
+            "offset": 50857
+          },
+          "JBIG": {
+            "found": true,
+            "offset": 50573
+          }
+        },
+        "runtime_files": [
+          "libjbig-0.dll"
+        ]
+      },
+      "component_name": "JBIG-KIT",
+      "id": "jbigkit",
+      "known_license": "GPL-2.0-or-later",
+      "licenses": [
+        {
+          "archive_member": "jbigkit-2.1/COPYING",
+          "path": "third-party-licenses/tesseract-dependencies/jbigkit-2.1-license-COPYING",
+          "role": "license",
+          "sha256": "91df39d1816bfb17a4dda2d3d2c83b1f6f2d38d53e53e41e8f97ad5ac46a0cad",
+          "size": 17982
+        }
+      ],
+      "optional_members_not_present": [
+        "authors"
+      ],
+      "runtime_files": [
+        "libjbig-0.dll"
+      ],
+      "status": "collected",
+      "version_requested": "2.1"
+    },
+    {
+      "archive": {
+        "path": "third-party-sources/libiconv-1.17.tar.gz",
+        "sha256": "8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313",
+        "size": 5413283,
+        "url": "https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.17.tar.gz"
+      },
+      "archive_url": "https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.17.tar.gz",
+      "association_note": "Upstream source/tag association; do not treat as exact DLL build identity unless PE version_info below independently agrees.",
+      "component_name": "GNU libiconv",
+      "id": "libiconv",
+      "known_license": "LGPL-2.1-or-later",
+      "licenses": [
+        {
+          "archive_member": "libiconv-1.17/AUTHORS",
+          "path": "third-party-licenses/tesseract-dependencies/libiconv-1.17-authors-AUTHORS",
+          "role": "authors",
+          "sha256": "ed10ef2a01effb12849006d43262ffde5cf72a7d5423bbc8aa66fc6959774c0c",
+          "size": 31
+        },
+        {
+          "archive_member": "libiconv-1.17/COPYING",
+          "path": "third-party-licenses/tesseract-dependencies/libiconv-1.17-license-COPYING",
+          "role": "license",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "size": 35147
+        }
+      ],
+      "runtime_files": [
+        "libiconv-2.dll"
+      ],
+      "status": "collected",
+      "version_requested": "1.17"
+    }
+  ]
+}

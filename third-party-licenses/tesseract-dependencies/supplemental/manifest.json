@@ -1,0 +1,157 @@
+{
+  "purpose": "Avisos upstream adicionais; versões binárias devem ser conferidas no manifesto do runtime.",
+  "files": [
+    {
+      "component": "libarchive",
+      "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/COPYING",
+      "file": "libarchive-LICENSE.txt",
+      "sha256": "30e556b3959e3985d66efefec5eaac51d4995053caa1d3cffe6eb916f146f229",
+      "bytes": 3089,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "libb2",
+      "url": "https://raw.githubusercontent.com/BLAKE2/libb2/master/COPYING",
+      "file": "libb2-LICENSE.txt",
+      "sha256": "6a1ee543e5282cd9061881edf462e6fdab181f328da71fc2c9a6950a80e94d01",
+      "bytes": 6556,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "openssl",
+      "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.3.0/LICENSE.txt",
+      "file": "openssl-LICENSE.txt",
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+      "bytes": 10175,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "libdeflate",
+      "url": "https://raw.githubusercontent.com/ebiggers/libdeflate/v1.20/COPYING",
+      "file": "libdeflate-LICENSE.txt",
+      "sha256": "5d246dd2537307b80fed9ba5fdddf5d0fe7a8f023393a071182b9daed56b40fe",
+      "bytes": 1052,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "expat",
+      "url": "https://raw.githubusercontent.com/libexpat/libexpat/R_2_6_2/expat/COPYING",
+      "file": "expat-LICENSE.txt",
+      "sha256": "122f2c27000472a201d337b9b31f7eb2b52d091b02857061a8880371612d9534",
+      "bytes": 1144,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "giflib",
+      "url": "https://raw.githubusercontent.com/mirrorer/giflib/master/COPYING",
+      "file": "giflib-LICENSE.txt",
+      "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e",
+      "bytes": 1088,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "jpeg-turbo",
+      "url": "https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/3.0.3/LICENSE.md",
+      "file": "jpeg-turbo-LICENSE.txt",
+      "sha256": "e548c96c0c09397c94b5c5531836c02ff2c403f1f2b130cad8e3ec9439b5a7cc",
+      "bytes": 5620,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "jpeg-ijg",
+      "url": "https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/3.0.3/README.ijg",
+      "file": "jpeg-ijg-LICENSE.txt",
+      "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e",
+      "bytes": 12739,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "Lerc",
+      "url": "https://raw.githubusercontent.com/Esri/lerc/master/LICENSE",
+      "file": "Lerc-LICENSE.txt",
+      "sha256": "77a8b761727c75e2167b15bfdf61b2c0bcf8792271228bebe80779106ad00671",
+      "bytes": 9198,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "lz4",
+      "url": "https://raw.githubusercontent.com/lz4/lz4/v1.9.4/LICENSE",
+      "file": "lz4-LICENSE.txt",
+      "sha256": "2949fcf758d3c9bcb05f8393ca42cadfa15be04eb4ae4b3327c4ad7957511e1b",
+      "bytes": 635,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "xz",
+      "url": "https://raw.githubusercontent.com/tukaani-project/xz/v5.4.6/COPYING",
+      "file": "xz-LICENSE.txt",
+      "sha256": "29a1e305b2e34eefe5d4602d00cde1d528b71c5d9f2eec5106972cf6ddb6f73f",
+      "bytes": 3347,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "openjpeg",
+      "url": "https://raw.githubusercontent.com/uclouvain/openjpeg/v2.5.2/LICENSE",
+      "file": "openjpeg-LICENSE.txt",
+      "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6",
+      "bytes": 2112,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "libpng",
+      "url": "https://raw.githubusercontent.com/pnggroup/libpng/v1.6.43/LICENSE",
+      "file": "libpng-LICENSE.txt",
+      "sha256": "7317e078e2d3b5d7ba5a6159e650945153262b44b76f6700f8e9edb261c5143e",
+      "bytes": 5345,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "libtiff",
+      "url": "https://gitlab.com/libtiff/libtiff/-/raw/v4.6.0/LICENSE.md",
+      "file": "libtiff-LICENSE.txt",
+      "sha256": "0780558a8bfba0af1160ec1ff11ade4f41c0d7deafd6ecfc796b492a788e380d",
+      "bytes": 1164,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "libwebp",
+      "url": "https://raw.githubusercontent.com/webmproject/libwebp/v1.4.0/COPYING",
+      "file": "libwebp-LICENSE.txt",
+      "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+      "bytes": 1496,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "zlib",
+      "url": "https://raw.githubusercontent.com/madler/zlib/v1.3.1/LICENSE",
+      "file": "zlib-LICENSE.txt",
+      "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243",
+      "bytes": 1002,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "zstd",
+      "url": "https://raw.githubusercontent.com/facebook/zstd/v1.5.6/LICENSE",
+      "file": "zstd-LICENSE.txt",
+      "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8",
+      "bytes": 1549,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "winpthreads",
+      "url": "https://raw.githubusercontent.com/mingw-w64/mingw-w64/master/mingw-w64-libraries/winpthreads/COPYING",
+      "file": "winpthreads-LICENSE.txt",
+      "sha256": "63263614cdd29f2f93cba85e992f041b31f9fc7b4033692f31269489a8a1b177",
+      "bytes": 2883,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "component": "bzip2",
+      "url": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+      "file": "bzip2-LICENSE.txt",
+      "sha256": "c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3",
+      "bytes": 1896,
+      "content_type": "application/x-gzip"
+    }
+  ]
+}

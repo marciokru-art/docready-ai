@@ -1,0 +1,10 @@
+{
+  "name": "docready-ai",
+  "productName": "DocReady AI",
+  "version": "2.1.1",
+  "description": "OCR local com fila, revisão incremental, estrutura e divisão em lotes.",
+  "main": "main.js",
+  "author": "Manus AI",
+  "license": "MIT",
+  "private": true
+}

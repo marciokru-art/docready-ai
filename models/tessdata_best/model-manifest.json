@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "component": "tessdata_best",
+  "repository": "tesseract-ocr/tessdata_best",
+  "repository_url": "https://github.com/tesseract-ocr/tessdata_best",
+  "api_url": "https://api.github.com/repos/tesseract-ocr/tessdata_best/contents",
+  "commit": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec",
+  "commit_api_url": "https://api.github.com/repos/tesseract-ocr/tessdata_best/commits/e12c65a915945e4c28e237a9b52bc4a8f39a0cec",
+  "commit_url": "https://github.com/tesseract-ocr/tessdata_best/commit/e12c65a915945e4c28e237a9b52bc4a8f39a0cec",
+  "commit_date": "2024-03-07T09:58:05Z",
+  "commit_message": "Rename frk -> deu_latf (ISO 639-3, ISO 15924)",
+  "license": {
+    "spdx": "Apache-2.0",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/e12c65a915945e4c28e237a9b52bc4a8f39a0cec/LICENSE",
+    "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+    "size": 10173
+  },
+  "models": [
+    {
+      "language": "eng",
+      "path": "eng.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/e12c65a915945e4c28e237a9b52bc4a8f39a0cec/eng.traineddata",
+      "sha256": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba",
+      "size": 15400601
+    },
+    {
+      "language": "por",
+      "path": "por.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/e12c65a915945e4c28e237a9b52bc4a8f39a0cec/por.traineddata",
+      "sha256": "711de9dbb8052067bd42f16b9119967f30bada80d57e2ef24f65d09f531adb04",
+      "size": 8159939
+    }
+  ],
+  "configs": [
+    {
+      "path": "configs/txt",
+      "sha256": "9bcbdbe285fd3a024be563cb237751ceb3435d86610e231f08894023321af5d7",
+      "size": 166,
+      "source": "build/payload/runtime/tesseract/tessdata/configs/txt",
+      "source_kind": "copied from the distributed tessdata_fast configuration tree"
+    },
+    {
+      "path": "configs/tsv",
+      "sha256": "59d079bb75d8b3d7c839a3564580cb559e362c93a9d70f234e421c0c3e767e04",
+      "size": 22,
+      "source": "build/payload/runtime/tesseract/tessdata/configs/tsv",
+      "source_kind": "copied from the distributed tessdata_fast configuration tree"
+    }
+  ],
+  "offline_distribution": {
+    "source_tree": "models/tessdata_best",
+    "windows_payload_tree": "build/payload/runtime/tesseract/tessdata_best",
+    "tesseract_option": "--tessdata-dir <tree>",
+    "note": "The best tree is separate from tessdata_fast. The model files are official upstream artifacts; txt and tsv are command configs copied from the existing fast tree."
+  }
+}

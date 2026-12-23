@@ -1,0 +1,55 @@
+# Dependências e caches locais
+node_modules/
+.npm/
+.cache/
+.pytest_cache/
+.mypy_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Saídas de build e resultados gerados
+/build/payload/
+/build/test-results/
+/build/recovered/
+/build/recovered-v1/
+/build/installer-extracted/
+/build/real-work/
+/build/*.exe
+/build/*.msi
+/build/*.log
+/test-results/
+/coverage/
+/dist/
+
+# Downloads adicionais: preservar o wheel pypdf fixado já distribuído
+/build/downloads/*
+!/build/downloads/
+!/build/downloads/pypdf-7.3.1-*.whl
+
+# Documentos/evidências e áreas de trabalho privadas
+/docs/evidencias/
+/docs/private/
+/docs/privado/
+**/evidencias/
+**/private/
+**/privado/
+**/recovered/
+**/real-work/
+
+# Segredos e credenciais locais
+.env
+.env.*
+*.secret
+*.token
+*.pem
+*.p12
+*.pfx
+credentials/
+secrets/
+
+# Não ignorar as fixtures PDF sintéticas versionáveis
+tests/fixtures-v2/*.pdf
+!tests/fixtures-v2/rotulos.pdf
+!tests/fixtures-v2/senha.pdf
+!tests/fixtures-v2/sintetico.pdf

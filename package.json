@@ -1,0 +1,19 @@
+{
+  "name": "docready-ai-desktop-source",
+  "version": "2.1.1",
+  "private": true,
+  "license": "MIT",
+  "description": "Código-fonte e build do aplicativo Windows DocReady AI.",
+  "scripts": {
+    "start": "electron app",
+    "test:backend": "python3 -m unittest discover -s tests -p \"test_*v2.py\"",
+    "analyze:rea": "rea analyze-javascript-application ./app --format json",
+    "assemble": "python3 build/assemble.py",
+    "test:desktop": "xvfb-run -a node tests/desktop_v2.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.3.0",
+    "playwright-core": "1.64.1",
+    "rea-agents": "6.8.0"
+  }
+}

@@ -1,0 +1,48 @@
+'use strict';
+const { _electron }=require('playwright-core');
+const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),assert=require('node:assert/strict');
+(async()=>{
+ const root=path.resolve(__dirname,'..'),folder=fs.mkdtempSync(path.join(os.tmpdir(),'pdfmd-ui-'));
+ const input=path.join(folder,'Teste de interface português.pdf');fs.copyFileSync(path.join(__dirname,'fixtures-v2/rotulos.pdf'),input);
+ const instance=await _electron.launch({executablePath:require('electron'),args:[path.join(root,'app')],env:{...process.env,XDG_CONFIG_HOME:path.join(folder,'profile'),PDFMD_PYTHON:'/usr/bin/python3'},timeout:60000});
+ try {
+  const page=await instance.firstWindow();await page.waitForLoadState('domcontentloaded'); const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await instance.evaluate(({dialog},input)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[input]});},input);
+  await page.evaluate(()=>{window.uiEvents=[];window.pdfApp.onEvent(e=>window.uiEvents.push(e));});
+  await page.click('[data-step="setup"]'); await page.click('#choosePdfButton');
+  await page.waitForFunction(folder=>document.querySelector('#selectedFiles').textContent.includes(folder),folder);
+  const selection=await page.locator('#selectedFiles').innerText();assert.ok(selection.includes(folder));
+  assert.equal(await page.locator('#outputPath').innerText(),folder);
+  const alternative=fs.mkdtempSync(path.join(os.tmpdir(),'pdfmd-other-'));
+  await instance.evaluate(({dialog},value)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[value]});},alternative);
+  await page.click('#chooseOutputButton');assert.equal(await page.locator('#outputPath').innerText(),alternative);
+  await instance.evaluate(({dialog},value)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[value]});},input);
+  await page.click('#choosePdfButton');assert.equal(await page.locator('#outputPath').innerText(),folder);assert.equal(await page.isChecked('#overrideOutputCheckbox'),false);
+  await page.selectOption('#dpiSelect','200');await page.uncheck('#orientationOption');await page.uncheck('#deskewOption');await page.check('#structureOption');
+  await page.click('#convertButton');
+  await page.waitForFunction(()=>window.uiEvents.some(e=>e.type==='queued'),{timeout:30000});
+  const queued=await page.evaluate(()=>window.uiEvents.find(e=>e.type==='queued'));assert.equal(queued.outputDir,folder);
+  await page.waitForFunction(id=>window.uiEvents.some(e=>e.type==='complete'&&e.job_id===id)||window.uiEvents.some(e=>e.type==='error'&&e.job_id===id),queued.job_id,{timeout:120000});
+  const bad=await page.evaluate(id=>window.uiEvents.find(e=>e.type==='error'&&e.job_id===id),queued.job_id);assert.ok(!bad,JSON.stringify(bad));
+  await page.click('[data-step="queue"]');await page.click(`.job-row[data-job-id="${queued.job_id}"] [data-action="review"]`);
+  await page.waitForSelector('#pageList [data-page="1"]');assert.ok(await page.locator('#pageList .page-item').count()<=50);
+  await page.click('#pageList [data-page="1"]');await page.waitForFunction(()=>document.querySelector('#reviewText').value.length>20,{timeout:30000});
+  assert.ok(await page.locator('#pagePreview img').count());await page.waitForFunction(()=>document.querySelectorAll('.overlay-box').length>0);
+  await page.uncheck('#ocrIndicatorToggle');assert.equal(await page.locator('.overlay-box').count(),0);await page.check('#ocrIndicatorToggle');await page.waitForFunction(()=>document.querySelectorAll('.overlay-box').length>0);
+  const original=await page.inputValue('#reviewText');await page.fill('#reviewText',original+'\nREVISÃO UI DE TESTE.\n');
+  await instance.evaluate(({BrowserWindow},id)=>BrowserWindow.getAllWindows()[0].webContents.send('pdf:event',{type:'progress',job_id:id,page:3,total:4,message:'Regressão: evento de progresso durante revisão',report:{pages:4,ocr_pages_completed:3,counts:{ready:3}}}),queued.job_id);
+  await page.waitForTimeout(100);assert.ok(await page.isVisible('#reviewPanel'));assert.match(await page.inputValue('#reviewText'),/REVISÃO UI DE TESTE/);assert.equal(await page.isDisabled('#generateChunksButton'),false);
+  const liveJob=await page.evaluate(id=>window.pdfApp.getQueue().then(q=>q.find(j=>j.job_id===id)),queued.job_id);
+  await instance.evaluate(({BrowserWindow},job)=>BrowserWindow.getAllWindows()[0].webContents.send('pdf:event',{type:'complete',job_id:job.job_id,output:job.output,report:job.report}),liveJob);
+  await page.click('#pageList [data-page="2"]');await page.waitForSelector('#dirtyModal:not(.is-hidden)');await page.click('#dirtyCancelButton');assert.match(await page.inputValue('#reviewText'),/REVISÃO UI DE TESTE/);
+  await page.click('#saveReviewButton');await page.waitForFunction(()=>document.querySelector('#reviewStateText').textContent==='Revisada');
+  await page.click('#exportButton');await page.waitForFunction(()=>document.querySelector('#noticeRegion').textContent.includes('Markdown exportado'),{timeout:30000});assert.match(fs.readFileSync(queued.output,'utf8'),/REVISÃO UI DE TESTE/);
+  await page.fill('#chunkMaxBytes','3000');await page.fill('#chunkMaxPages','2');await page.fill('#chunkContext','');await page.fill('#chunkReservePrompt','0');await page.fill('#chunkReserveResponse','0');await page.fill('#chunkOverlap','50');await page.selectOption('#chunkTokenizer','bytes_only');
+  await page.click('#generateChunksButton');await page.waitForFunction(()=>document.querySelector('#chunkResult').textContent.includes('gerados'),{timeout:30000});
+  const manifestPath=path.join(folder,path.basename(queued.output,'.md')+'-lotes','manifest.json');assert.ok(fs.existsSync(manifestPath));const manifest=JSON.parse(fs.readFileSync(manifestPath));assert.ok(manifest.ranges.length>0);assert.ok(manifest.coverage_complete);
+  await page.check('#lowConfidenceFilter');await page.waitForTimeout(200);await page.uncheck('#lowConfidenceFilter');
+  await page.screenshot({path:path.join(root,'build/test-results/v2/ui-review.png'),fullPage:true});
+  assert.equal(errors.length,0,JSON.stringify(errors));
+  const result={status:'passed',platform:process.platform,architecture:process.arch,automatic_output_folder:true,real_ocr_pages:4,tests:['selecionar PDF pelo botão','pasta automática sem diálogo adicional','nova seleção redefine pasta personalizada','revisão preservada em evento de progresso simulado','lotes habilitados com páginas prontas','enfileirar pelo botão','revisar pelo botão','imagem e caixas OCR','toggle de caixas sem perder texto','cancelar troca de página com alterações','salvar texto','exportar pelo botão','gerar lotes reais pelo botão','paginação limitada a 50'],console_errors:errors};fs.writeFileSync(path.join(root,'build/test-results/v2/ui-buttons.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));
+ } finally {await instance.evaluate(({app})=>app.exit(0)).catch(()=>{});await instance.close().catch(()=>{});}
+})().catch(e=>{console.error(e);process.exitCode=1;});

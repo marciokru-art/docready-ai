@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "product": "DocReady AI",
+  "product_version": "2.1.1",
+  "artifacts": [
+    {
+      "component": "electron",
+      "version": "45.3.0",
+      "filename": "electron-v45.3.0-win32-x64.zip",
+      "url": "https://github.com/electron/electron/releases/download/v45.3.0/electron-v45.3.0-win32-x64.zip",
+      "sha256": "b43b532e712a4323f4224627b73808a039c9769fdf7ba1dbc3cb49c1dbfa350b",
+      "size": 158018881
+    },
+    {
+      "component": "python_embeddable",
+      "version": "3.12.10",
+      "filename": "python-3.12.10-embed-amd64.zip",
+      "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip",
+      "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+      "size": 11133606
+    },
+    {
+      "component": "tesseract",
+      "version": "v5.4.0.20240606",
+      "filename": "tesseract-ocr-w64-setup-5.4.0.20240606.exe",
+      "url": "https://github.com/UB-Mannheim/tesseract/releases/download/v5.4.0.20240606/tesseract-ocr-w64-setup-5.4.0.20240606.exe",
+      "sha256": "c885fff6998e0608ba4bb8ab51436e1c6775c2bafc2559a19b423e18678b60c9",
+      "size": 50175248
+    },
+    {
+      "project": "Pillow",
+      "version": "13.0.0",
+      "filename": "pillow-13.0.0-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl",
+      "sha256": "ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b",
+      "size": 7272166,
+      "component": "Pillow"
+    },
+    {
+      "project": "pypdfium2",
+      "version": "5.15.2",
+      "filename": "pypdfium2-5.15.2-py3-none-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/fe/7f/8aa446529fa14523e5c18f89e823afc95526689f76a75efe68a82a10d850/pypdfium2-5.15.2-py3-none-win_amd64.whl",
+      "sha256": "74d1bace34fb01c660d0b64344d5a4b7d276942b7c6623c88ab59ea21c5acfbd",
+      "size": 4187589,
+      "component": "pypdfium2"
+    },
+    {
+      "component": "pypdf",
+      "version": "7.3.1",
+      "filename": "pypdf-7.3.1-py3-none-any.whl",
+      "sha256": "2068a8b29c28e498eb1c1fe531c53ef8f9be323252cb42fb9b3d1d3190ea91c3",
+      "size": 437077,
+      "source_type": "vendored OSS wheel in source tree"
+    },
+    {
+      "component": "tessdata_fast",
+      "language": "por",
+      "filename": "por.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/por.traineddata",
+      "sha256": "c4932b937207a9514b7514d518b931a99938c02a28a5a5a553f8599ed58b7deb",
+      "size": 1982756
+    },
+    {
+      "component": "tessdata_fast",
+      "language": "eng",
+      "filename": "eng.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/eng.traineddata",
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+      "size": 4113088
+    },
+    {
+      "component": "tessdata_fast",
+      "language": "osd",
+      "filename": "osd.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/osd.traineddata",
+      "sha256": "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff",
+      "size": 10562727
+    },
+    {
+      "component": "tessdata_fast_license",
+      "filename": "tessdata_fast-LICENSE",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    }
+  ],
+  "policy": "All downloaded bytes must match pinned size and SHA-256. Mutable URLs fail closed if content changes; no latest-resolution fallback."
+}

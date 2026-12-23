@@ -1,0 +1,768 @@
+{
+  "schema_version": 1,
+  "product": "DocReady AI",
+  "version": "2.1.1",
+  "scope": "sanitized source preparation, not an approved signed release",
+  "app_backend_files_unchanged": 15,
+  "files": [
+    {
+      "path": ".github/workflows/windows-review.yml",
+      "size": 2137,
+      "sha256": "220f5edb6cc3049c3624c4acae37331eaebd810944c8a5ef9bc541a954dd93be"
+    },
+    {
+      "path": ".gitignore",
+      "size": 953,
+      "sha256": "64671af64919f2e9b0a233be1663f78776bc1c1cb4c75495ce3322eaa0cb0427"
+    },
+    {
+      "path": "CODE_SIGNING_POLICY.md",
+      "size": 3131,
+      "sha256": "31bf9ebd68664ac1b20e913153b757c953062a0eb34c15c4c7cc0855ebd0bce5"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1269,
+      "sha256": "bb3a8002b25350db3c72d828b668ad9be82819878d1c0079956adf4b106ac5c1"
+    },
+    {
+      "path": "PRIVACY.md",
+      "size": 2872,
+      "sha256": "edc57f55599932025f72629e75dbfb8056b4fe4d78295284ff262b117db869c8"
+    },
+    {
+      "path": "README.md",
+      "size": 4438,
+      "sha256": "43965e081d5f8f67f8da98b5bd9683de81b865e9d27d0768a78517803d4e2b40"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 5180,
+      "sha256": "7766bc075a2af5e5f89de04543d4f431d1435dbf54221325fe5be86429824e8b"
+    },
+    {
+      "path": "app/index.html",
+      "size": 20468,
+      "sha256": "0ff33cdd3b6d5287eb7f8ac482061db37200a67956a07d14c64ea48acb28c0aa"
+    },
+    {
+      "path": "app/main.js",
+      "size": 24421,
+      "sha256": "3cdc2354119144c5d665e9f95dc96302d1a53b63f056a8b427b12e066ff51b44"
+    },
+    {
+      "path": "app/package.json",
+      "size": 259,
+      "sha256": "ed0673d4644775468a416712917598d3097123660e2f7ab7f09dfc64e1600ade"
+    },
+    {
+      "path": "app/preload.js",
+      "size": 1827,
+      "sha256": "36e18a27bd1348e36bbf6cbccd410e21d026c49261ded565afa4792454f5c8d5"
+    },
+    {
+      "path": "app/renderer.js",
+      "size": 67595,
+      "sha256": "774a7074fce3bde3c9c3aa954324fdac13de8cbf4adb0b5e26a99f22b0810183"
+    },
+    {
+      "path": "app/styles.css",
+      "size": 33687,
+      "sha256": "f9929255053f162cc2ffd4c5f6293880bf2173e000a6f2e359ded80f8fe25aec"
+    },
+    {
+      "path": "backend/alerts.py",
+      "size": 2684,
+      "sha256": "6c783a3ba9431b550739db717867784f90d3da88c5dc9987c5f6840578b9c1c6"
+    },
+    {
+      "path": "backend/bootstrap.py",
+      "size": 883,
+      "sha256": "6a9a18df6dcd6b539971a70584e631d99b435963320855c54d7c50dd3f96f558"
+    },
+    {
+      "path": "backend/chunking.py",
+      "size": 47769,
+      "sha256": "3148aa338c50fc140024b1007f5c89b719362e1d2f775038d862fd16d87ff3bf"
+    },
+    {
+      "path": "backend/engine.py",
+      "size": 66525,
+      "sha256": "17f00943c13f348b0274e955a7fdeaf46d58bd675183e5a787c1e5770aee6595"
+    },
+    {
+      "path": "backend/offline.py",
+      "size": 1185,
+      "sha256": "4dfed59d61929093dd2d70f20d2878c2f7ff19f33e20605e140fac302b46b9b8"
+    },
+    {
+      "path": "backend/quality.py",
+      "size": 75787,
+      "sha256": "c0cba46af487183e2230221838d6cd3638f95981a4706385554560a7bcb4136d"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "size": 46,
+      "sha256": "40f1d1b789dd837d1e0c5c76da9f4acc4e7dbbd02285ab75a32027f95a14dfc8"
+    },
+    {
+      "path": "backend/store.py",
+      "size": 13918,
+      "sha256": "08b4755f9197ddc346c17afd3873be4b07baba5bfdf0988e5c4b84202e490ba6"
+    },
+    {
+      "path": "backend/winlimits.py",
+      "size": 2568,
+      "sha256": "8de0104a805f27d15a150eadb856740d41f4435f8df28bf473f1ada058d23b81"
+    },
+    {
+      "path": "build/assemble.py",
+      "size": 3723,
+      "sha256": "7594eaeff8855b66fccd4d87015c890aa272992a72c2dc945fa5067bffcfdae1"
+    },
+    {
+      "path": "build/downloads/pypdf-7.3.1-py3-none-any.whl",
+      "size": 437077,
+      "sha256": "2068a8b29c28e498eb1c1fe531c53ef8f9be323252cb42fb9b3d1d3190ea91c3"
+    },
+    {
+      "path": "build/fetch-runtimes-pinned.py",
+      "size": 7079,
+      "sha256": "a751f39cfc47dd7f2ae6ebc551050be3f75e923f5f455afa162782bda5565f1f"
+    },
+    {
+      "path": "build/fetch-runtimes.py",
+      "size": 32662,
+      "sha256": "0a2dadbad146abf92e19f0ca801930357101b83bb0178245b7c995eb32d41d95"
+    },
+    {
+      "path": "build/installer.nsi",
+      "size": 4455,
+      "sha256": "911d7402ba3ea473dd2a7e9a485bbdfcbdd28a6e3f98ae1b7b4198773c308dd0"
+    },
+    {
+      "path": "build/preflight-public.py",
+      "size": 2521,
+      "sha256": "cbbf7e7af0062c41a7dfcea3634035552419c3cf9805624737a0f232b146eb52"
+    },
+    {
+      "path": "build/rebuild-v2.py",
+      "size": 3806,
+      "sha256": "7aeebc79f54ec6f198a19e893b26994c583d08897416911a114c28a6624a83ca"
+    },
+    {
+      "path": "build/runtime-manifest.json",
+      "size": 201061,
+      "sha256": "556d0017f52076ee9447a2d802f8a7801afa8561a0c02b408998b0b31fd0ffae"
+    },
+    {
+      "path": "build/update-runtime-manifest.py",
+      "size": 4949,
+      "sha256": "876663f5aaf42bc7392e50c6e9775200cda1f80fa92a7eebe8101e20b232f7d2"
+    },
+    {
+      "path": "build/upstream-pins.json",
+      "size": 3691,
+      "sha256": "582cf16cd07b4d6afa41b4eb080f1d318a1d07062fa63f3439680620ab813eb0"
+    },
+    {
+      "path": "build/verify-installer-v2.py",
+      "size": 4018,
+      "sha256": "cb6d15e8850bafff0f1682c6225f8fd5fafe02a861d8531eb41be226a6105d53"
+    },
+    {
+      "path": "docs/ASSINATURA-E-BUILD.md",
+      "size": 3476,
+      "sha256": "71a9d7efb93ffa0865ed55644a7d00f421fd3bd5c1b242a2510f3b19bdde97b0"
+    },
+    {
+      "path": "docs/GUIA-DE-USO.md",
+      "size": 16490,
+      "sha256": "19faf42e92d5f2231ab79c6e357fe5490bf0bf0cef87b69c1ac4a6c094d922c2"
+    },
+    {
+      "path": "docs/REA-E-ARQUITETURA.md",
+      "size": 6652,
+      "sha256": "af1af3fa9cf165739f5d6f409f810e56fb15a39a6f6fa85f61f7def542431be7"
+    },
+    {
+      "path": "models/tessdata_best/LICENSE",
+      "size": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    },
+    {
+      "path": "models/tessdata_best/configs/tsv",
+      "size": 22,
+      "sha256": "59d079bb75d8b3d7c839a3564580cb559e362c93a9d70f234e421c0c3e767e04"
+    },
+    {
+      "path": "models/tessdata_best/configs/txt",
+      "size": 166,
+      "sha256": "9bcbdbe285fd3a024be563cb237751ceb3435d86610e231f08894023321af5d7"
+    },
+    {
+      "path": "models/tessdata_best/eng.traineddata",
+      "size": 15400601,
+      "sha256": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba"
+    },
+    {
+      "path": "models/tessdata_best/model-manifest.json",
+      "size": 2602,
+      "sha256": "043fe97387fc60d57cb851dc382c482c1904ca3affa20530f4c07d601dce7f4e"
+    },
+    {
+      "path": "models/tessdata_best/por.traineddata",
+      "size": 8159939,
+      "sha256": "711de9dbb8052067bd42f16b9119967f30bada80d57e2ef24f65d09f531adb04"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 89318,
+      "sha256": "0340b60cf1bf175bbf224a232fc94ede58872ffd89b098b7f3d4326dec77ee16"
+    },
+    {
+      "path": "package.json",
+      "size": 605,
+      "sha256": "87e4f57f05a0bcc6f337d3e353f026d80b207f2a2b4a8ed23fc3dd25866804e0"
+    },
+    {
+      "path": "tests/desktop_branding_v2.cjs",
+      "size": 7647,
+      "sha256": "9e1d8947184715a4a8d2f78dfeadd326851ad58095b58b175ab978fa3f9424f0"
+    },
+    {
+      "path": "tests/desktop_diagnostics_v2.cjs",
+      "size": 7078,
+      "sha256": "134d7e4ba758867fde0db96a76619fd85209ae3ec13cc7d93cccf4322aedab4b"
+    },
+    {
+      "path": "tests/desktop_selective_v2.cjs",
+      "size": 12687,
+      "sha256": "259e221c954f6585c4ea2f54d53d822ef5451e197609bd367069b7f3080d5e93"
+    },
+    {
+      "path": "tests/desktop_skip_review_v2.cjs",
+      "size": 14769,
+      "sha256": "c0e9f3ee4c80c930ceeed650e75b3ea2d07e0e19cb212535c4238644cea6f518"
+    },
+    {
+      "path": "tests/desktop_ui_v2.cjs",
+      "size": 7031,
+      "sha256": "52f39228ccdd68cf58d693ae97beab88ae751a480d5b61016d06e25df2792c6e"
+    },
+    {
+      "path": "tests/desktop_v2.cjs",
+      "size": 6106,
+      "sha256": "a44150829bc08d8ef8964b27671646972b1ea33240424fcb22cc29d52c545ef5"
+    },
+    {
+      "path": "tests/fixtures-v2/rotulos.pdf",
+      "size": 25591,
+      "sha256": "915b66cac2d49457ea4faafcdfef5e3cd0e38b2f2aa925092bfc6ba0f0d27c29"
+    },
+    {
+      "path": "tests/fixtures-v2/senha.pdf",
+      "size": 23246,
+      "sha256": "2caa784855bf038335ce576f3278fbbdfb78806174265119d4e8bcd84e64faa8"
+    },
+    {
+      "path": "tests/fixtures-v2/sintetico.pdf",
+      "size": 25996,
+      "sha256": "3117b8daf6792d2b4bb3e86d7290651bd7ee1f7f8beee7d6697d13beba11783b"
+    },
+    {
+      "path": "tests/offline_native_v2.py",
+      "size": 3770,
+      "sha256": "377d6ae51e711e659e325da5a8ebccab3d69bc1e72138146207091ae1dccf078"
+    },
+    {
+      "path": "tests/quality_real_v2.py",
+      "size": 3675,
+      "sha256": "97aa4292308fb5d63bfbfee2c18bf1459e50e60613b17b4c4052ce8d5f9fc212"
+    },
+    {
+      "path": "tests/quality_selective_v2.py",
+      "size": 4285,
+      "sha256": "8a874415e3b4e92d23c6070f967a6174299f1afc21a3adfd3cacd8b89369c3f9"
+    },
+    {
+      "path": "tests/structure_real_v2.py",
+      "size": 2237,
+      "sha256": "fea24c04d39220ccd97bdf1d281a1ac328ed6fa2cfdd152d259e00a78483784b"
+    },
+    {
+      "path": "tests/test_alerts_v2.py",
+      "size": 8151,
+      "sha256": "27f4c5bf0a3e7541b27990a0b8969ffd4ac98e15210815418b34953414306161"
+    },
+    {
+      "path": "tests/test_backend_v2.py",
+      "size": 5845,
+      "sha256": "704e1945b822938c98629a481a6e988ba1728dbb9dd6a7174b6ea43ffe1b49ef"
+    },
+    {
+      "path": "tests/test_branding_v2.py",
+      "size": 955,
+      "sha256": "6761c274a556635e9bdf05d65b5f91f09c27b97cc9b9920c1f5d10ac85a013e6"
+    },
+    {
+      "path": "tests/test_chunking_v2.py",
+      "size": 9212,
+      "sha256": "cc83a97223cd951c48c26cff28dcd3442715a54d623e92eec3040b4f67ed41d8"
+    },
+    {
+      "path": "tests/test_pinned_build_v2.py",
+      "size": 3117,
+      "sha256": "690c76db4d4f43b50e9a20a09f1ed3568780350c8ed1ac5f2363bad6b63a6776"
+    },
+    {
+      "path": "tests/test_quality_v2.py",
+      "size": 7988,
+      "sha256": "4263fdbec792aa3c8700f83522f7d24de36b65e7fd7f27b9cfd9060fc29e1b16"
+    },
+    {
+      "path": "tests/test_security_v2.py",
+      "size": 1582,
+      "sha256": "39efbbef66fe2fb85599d1198c65e3cdc489cde3d5973473e6c032440a1ec415"
+    },
+    {
+      "path": "tests/test_selective_v2.py",
+      "size": 9277,
+      "sha256": "fefbff447e0154575c386aaeb64681ead2af7ae16acb4c52eb7bca6856ac99d7"
+    },
+    {
+      "path": "tests/test_startup_v2.py",
+      "size": 8401,
+      "sha256": "0b7a7207ba56d89d48c053a718fab31900afd9d9ca75712b2609f3a8cf6ef369"
+    },
+    {
+      "path": "tests/test_state_v2.py",
+      "size": 3156,
+      "sha256": "348d55b49ea7e79047b4f805f90bbc48f7907951fa273ea2a0ea5932656cba9a"
+    },
+    {
+      "path": "tests/volume_v2.py",
+      "size": 2510,
+      "sha256": "a26ea58a0312bb383877d8b0bb9c81ed5e7ecece744e62d8fee23b71b941071f"
+    },
+    {
+      "path": "third-party-licenses/electron/LICENSE",
+      "size": 1096,
+      "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
+    },
+    {
+      "path": "third-party-licenses/electron/LICENSES.chromium.html",
+      "size": 5705935,
+      "sha256": "7dac8267ac6da8d959cfe88f5f055b18a397f10230380b5329125e167bf5639b"
+    },
+    {
+      "path": "third-party-licenses/pypdf/LICENSE",
+      "size": 1605,
+      "sha256": "a97ac230e5f33ef10a5367a850eb01f91f1a0b064e34742c7794d2294557f524"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pillow-13.0.0.dist-info/licenses/LICENSE",
+      "size": 78481,
+      "sha256": "988ffe8ab3480b0f4e9a0ab2702bffd73d9fb6b47198043fb3ba101a62fac236"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/SHARED/Apache-2.0.txt",
+      "size": 11562,
+      "sha256": "e8de1a7393457e9c88768b78e6ba790622fbefb040ce48194c2cb0f1b6d4e9ff"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/abseil.txt",
+      "size": 34,
+      "sha256": "2b6958687fd4b5127aaa0398910ea51a33ec501e99b1043884ae2422b48f5120"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/agg23.txt",
+      "size": 739,
+      "sha256": "000aa4a787d3f3e5e02ebb02e55560bb1f04fa383a4ea262eed60c7e2bcc1d11"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+      "size": 3872,
+      "sha256": "6016472d2a5cada75c572758af89b2d0acbb8ca50f54471ede2304e2150e9911"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/catapult.txt",
+      "size": 1510,
+      "sha256": "eb09f5a3f8ad0e302f5a9212f77b2360bce8b56ad7539294fd38ad16d6ff4101"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/cpu_features.txt",
+      "size": 1581,
+      "sha256": "7d14bd360e234545369b9cf0df2043642dfacf22f29913e54d3c1c53aee259d8"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/libunwind.txt",
+      "size": 5471,
+      "sha256": "6f26e5314b2437de6860ef81700271ee4d58acc560ef940206f5b65bc20a216b"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+      "size": 36563,
+      "sha256": "46a0436acebcd76e074f6a4a518ece8262ec1e23a4f986ccc97f07ebe727955b"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+      "size": 933,
+      "sha256": "2be7ca5745e68fd3534f124b44970fbb5d506053f0a2e81fb490d6e0d360e62f"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Boost.txt",
+      "size": 1361,
+      "sha256": "beb8e42e9d6b4284e03304d05a81a0755200a965fc8d0a5e0aea1e84cf805d6e"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/fast_float.txt",
+      "size": 1106,
+      "sha256": "bf1b57355feca8fce77ee95f48002f8d4789fb71b30ec7599c06cda4901fbb2b"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/freetype.txt",
+      "size": 6910,
+      "sha256": "93db264e083fa85b7494b3dd47a214a4043b37170d7079cd4b16eb05842f5eac"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/harfbuzz.txt",
+      "size": 2013,
+      "sha256": "bd836c0ddca8ea0bab54a03cd32b6ff7256cbb3840fca2edc1249a4ed92c5b02"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/highway.txt",
+      "size": 32,
+      "sha256": "a4e3fb11044d78e2a9464e6dd9357834fe35a6ded21157f73a8c370207629630"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/icu.txt",
+      "size": 25697,
+      "sha256": "fcd7d69d457ebec8024269777c5d9cf3afc554592484d3dc7d9e619872f89c9c"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/lcms.txt",
+      "size": 1381,
+      "sha256": "295009507fa4dae3cf8e30b4487a5b16d69714a8e4176eef6c42a9143f490751"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.ijg",
+      "size": 13059,
+      "sha256": "db16a04128171879c60708d171b88d97345a2dd20f9bfc173680a4497c73f704"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.md",
+      "size": 5755,
+      "sha256": "be2b2b5ab168bce87bc3e31f2a5c5adba4b7f6e9e51d618e958d1d46972ebd95"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libopenjpeg.txt",
+      "size": 1826,
+      "sha256": "f24f5b3d732a99ae41f2307626289ceffdf4f8a28e4d0cd4c07d58d7a8005d4a"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libpng.txt",
+      "size": 5479,
+      "sha256": "0ad3bfee8be10e5519949e7af492e36bc349376b75fbeb412229a5967e3e9434"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libtiff.txt",
+      "size": 1160,
+      "sha256": "8eeab3915f97f6f7b62a8008bf77e7ac3bfbb034b04d93cd63aafa10b2dd6614"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+      "size": 1103,
+      "sha256": "60ae0f13e76cc2eaaa108677eefa4ce16b647f6bbe8cf0a1ac9429d82eca7248"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+      "size": 1535,
+      "sha256": "91b2be0a4696a7f98e38ec95d53fb3c1e8a476ce7246f54390276f94d9508ec2"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_musl/musl.txt",
+      "size": 6389,
+      "sha256": "78b7299d4ca6d7cb8927e957b83e4bc85fd3a86f2c2c97f8b802a34ac512d775"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium-binaries.txt",
+      "size": 1186,
+      "sha256": "ae10144a9b76a631144bb743737e63ef4c9521572affbad4f26cb5cb98b03ff7"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium.txt",
+      "size": 1596,
+      "sha256": "d8a7290709944ec857b508f663d983cc051464e48cec11040240bcc14c566765"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/simdutf.txt",
+      "size": 1077,
+      "sha256": "c172a0ba936ff31230febb5dad869e25cb7c1a07480c7a381be8cf011bb52719"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/bigint.txt",
+      "size": 3438,
+      "sha256": "e6c59961fac76abbcdfba5868e85f7fe7eb4f710de816bae63302e4315951121"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fdlibm.txt",
+      "size": 256,
+      "sha256": "9117ecd79d00160524d0c923aa41c10cd3cab3753bc985e3069eaa9f1481cc17"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fp16.txt",
+      "size": 1170,
+      "sha256": "379a933d79d62910b33cc9f17f63a3430c16a8ee216a82e824e9e0169c0e1702"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+      "size": 1564,
+      "sha256": "947e007730399c016f392ecbfcfa9e2c1bfa227924fd2823e74ec1e10964e47d"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/strongtalk.txt",
+      "size": 1511,
+      "sha256": "45d1dff3ad3ed6aec8947f7ce6a4781c535f1d73450b703c594d8bc6285c7736"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/v8.txt",
+      "size": 1553,
+      "sha256": "befd10530f302b2108022be94d74eed4943880fc0626ab762ca7b53521813eeb"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/zlib.txt",
+      "size": 1357,
+      "sha256": "254398acc7ecebe67b2cab0582f82dac00557b959f75cdff19c00885758fc141"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/LICENSES/Apache-2.0.txt",
+      "size": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/LICENSES/BSD-3-Clause.txt",
+      "size": 1485,
+      "sha256": "ad9a9e823df025f42389c1812eae28019f657d1ed7b3a4ebfd5010b0736a0da4"
+    },
+    {
+      "path": "third-party-licenses/python-site-packages/pypdfium2-5.15.2.dist-info/licenses/LICENSES/CC-BY-4.0.txt",
+      "size": 14844,
+      "sha256": "f1b1748301cd4274f46733c218d510929661b4990855de5fc645dacd69c4371c"
+    },
+    {
+      "path": "third-party-licenses/python/LICENSE.txt",
+      "size": 36874,
+      "sha256": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419"
+    },
+    {
+      "path": "third-party-licenses/tessdata_best/LICENSE",
+      "size": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    },
+    {
+      "path": "third-party-licenses/tessdata_fast/LICENSE",
+      "size": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/gcc-14.1.0-COPYING.RUNTIME",
+      "size": 3324,
+      "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/gnu-GPL-2.0.txt",
+      "size": 17984,
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/gnu-GPL-3.0.txt",
+      "size": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/gnu-LGPL-2.1.txt",
+      "size": 26419,
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/jbigkit-2.1-license-COPYING",
+      "size": 17982,
+      "sha256": "91df39d1816bfb17a4dda2d3d2c83b1f6f2d38d53e53e41e8f97ad5ac46a0cad"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/leptonica-1.84.1-license-leptonica-license.txt",
+      "size": 1521,
+      "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/libiconv-1.17-authors-AUTHORS",
+      "size": 31,
+      "sha256": "ed10ef2a01effb12849006d43262ffde5cf72a7d5423bbc8aa66fc6959774c0c"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/libiconv-1.17-license-COPYING",
+      "size": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/ocr-dependency-sources.json",
+      "size": 33070,
+      "sha256": "dc26fb04957a2bcce5236c891dd3805103dfe092421f1c40ca2aa2f98d46bd0f"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/Lerc-LICENSE.txt",
+      "size": 9198,
+      "sha256": "77a8b761727c75e2167b15bfdf61b2c0bcf8792271228bebe80779106ad00671"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/bzip2-LICENSE.txt",
+      "size": 1896,
+      "sha256": "c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/expat-LICENSE.txt",
+      "size": 1144,
+      "sha256": "122f2c27000472a201d337b9b31f7eb2b52d091b02857061a8880371612d9534"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/giflib-LICENSE.txt",
+      "size": 1088,
+      "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/jpeg-ijg-LICENSE.txt",
+      "size": 12739,
+      "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/jpeg-turbo-LICENSE.txt",
+      "size": 5620,
+      "sha256": "e548c96c0c09397c94b5c5531836c02ff2c403f1f2b130cad8e3ec9439b5a7cc"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/libarchive-LICENSE.txt",
+      "size": 3089,
+      "sha256": "30e556b3959e3985d66efefec5eaac51d4995053caa1d3cffe6eb916f146f229"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/libb2-LICENSE.txt",
+      "size": 6556,
+      "sha256": "6a1ee543e5282cd9061881edf462e6fdab181f328da71fc2c9a6950a80e94d01"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/libdeflate-LICENSE.txt",
+      "size": 1052,
+      "sha256": "5d246dd2537307b80fed9ba5fdddf5d0fe7a8f023393a071182b9daed56b40fe"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/libpng-LICENSE.txt",
+      "size": 5345,
+      "sha256": "7317e078e2d3b5d7ba5a6159e650945153262b44b76f6700f8e9edb261c5143e"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/libtiff-LICENSE.txt",
+      "size": 1164,
+      "sha256": "0780558a8bfba0af1160ec1ff11ade4f41c0d7deafd6ecfc796b492a788e380d"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/libwebp-LICENSE.txt",
+      "size": 1496,
+      "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/lz4-LICENSE.txt",
+      "size": 635,
+      "sha256": "2949fcf758d3c9bcb05f8393ca42cadfa15be04eb4ae4b3327c4ad7957511e1b"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/manifest.json",
+      "size": 6167,
+      "sha256": "ba14e4600e09831276a5fd0cf4844b8385b6070cbed24120c3521b6e45a0d6df"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/openjpeg-LICENSE.txt",
+      "size": 2112,
+      "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/openssl-LICENSE.txt",
+      "size": 10175,
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/winpthreads-LICENSE.txt",
+      "size": 2883,
+      "sha256": "63263614cdd29f2f93cba85e992f041b31f9fc7b4033692f31269489a8a1b177"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/xz-LICENSE.txt",
+      "size": 3347,
+      "sha256": "29a1e305b2e34eefe5d4602d00cde1d528b71c5d9f2eec5106972cf6ddb6f73f"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/zlib-LICENSE.txt",
+      "size": 1002,
+      "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/supplemental/zstd-LICENSE.txt",
+      "size": 1549,
+      "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/tesseract-5.4.0-authors-AUTHORS",
+      "size": 787,
+      "sha256": "720862b7253993b348fe15f37ed6e0d4feb0fc8df8324284d75975d54dd29923"
+    },
+    {
+      "path": "third-party-licenses/tesseract-dependencies/tesseract-5.4.0-license-LICENSE",
+      "size": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party-licenses/tesseract/doc/LICENSE",
+      "size": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party-licenses/tesseract/doc/README.md",
+      "size": 8485,
+      "sha256": "099fb244ec3e34962afc4861a6c8c42d2727c2f834f23071070c6f2d557b164c"
+    },
+    {
+      "path": "third-party-sources/jbigkit-2.1.tar.gz",
+      "size": 438710,
+      "sha256": "de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932"
+    },
+    {
+      "path": "third-party-sources/leptonica-1.84.1.tar.gz",
+      "size": 13160084,
+      "sha256": "ecd7a868403b3963c4e33623595d77f2c87667e2cfdd9b370f87729192061bef"
+    },
+    {
+      "path": "third-party-sources/libiconv-1.17.tar.gz",
+      "size": 5413283,
+      "sha256": "8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313"
+    },
+    {
+      "path": "third-party-sources/tesseract-5.4.0.tar.gz",
+      "size": 1900009,
+      "sha256": "30ceffd9b86780f01cbf4eaf9b7fc59abddfcbaf5bbd52f9a633c6528cb183fd"
+    },
+    {
+      "path": "vendor/rea/package.json",
+      "size": 29095,
+      "sha256": "6994a82a814eb1155886de3948f0bc303a92960a19f3edd7af30535a158a3609"
+    }
+  ],
+  "exclusions": [
+    "private PDFs and OCR results",
+    "generated evidence and screenshots",
+    "local build output and caches",
+    "Windows runtime binaries",
+    "node_modules and credentials"
+  ],
+  "windows_execution_tested": false,
+  "signpath_approved": false
+}
